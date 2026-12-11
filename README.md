@@ -1,2 +1,11 @@
-# ussd-releases
-USSD app — Android releases
+# USSD — تطبيق أندرويد
+
+**تنزيل آخر إصدار:** [USSD.apk](https://github.com/mabughali88-jpg/ussd-releases/releases/latest/download/USSD.apk)
+
+تطبيق لإنشاء أكواد الدفع (جوال بي، بال باي، بنك فلسطين) والدفع بها مباشرة.
+
+- يعمل على أندرويد 5.0 فما فوق.
+- بعد التثبيت، يتحدّث التطبيق من داخله: الإعدادات ← «تحديث التطبيق».
+- إذا طلب Play Protect فحص التطبيق، اضغط «Scan app» ثم «Install».
+
+تم إنشاء التطبيق بواسطة محمد أبو غالي (أبو حسام).
